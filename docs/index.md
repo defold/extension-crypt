@@ -4,7 +4,7 @@ brief: This manual covers how to use various hashing and encoding algorithms in 
 ---
 
 # Defold Crypt documentation
-This extension provides functions for interacting with various hash and encode/decode algorithms. The extension wraps the [dmCrypt API](https://defold.com/ref/stable/dmCrypt/) from the Defold SDK to Lua.
+This extension provides functions for interacting with various hash and encode/decode algorithms. The extension wraps the [dmCrypt API](https://defold.com/ref/engine-dlib-src-dmsdk-dlib-crypt-h/) from the Defold SDK to Lua.
 
 
 ## Installation
